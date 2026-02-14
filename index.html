@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mafer Atilano Makeup | Replica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Styles */
+        :root {
+            --bg-color: #1a1a1a;
+            --accent-color: #b5a48b; /* Muted gold/tan tone */
+            --text-light: #ffffff;
+            --text-muted: #cccccc;
+            --section-padding: 80px 10%;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Raleway', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            min-height: 80vh;
+            padding: var(--section-padding);
+            background-color: #262626;
+            gap: 50px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: right;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid var(--accent-color);
+        }
+
+        .hero h2 {
+            font-style: italic;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        /* Services Section */
+        .services {
+            padding: var(--section-padding);
+            text-align: center;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            border: 1px solid #333;
+            padding: 30px;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-5px);
+        }
+
+        .service-number {
+            font-size: 2rem;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Contact Form */
+        .contact {
+            padding: var(--section-padding);
+            background-color: #111;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid var(--accent-color);
+            color: white;
+            outline: none;
+        }
+
+        button {
+            background-color: var(--accent-color);
+            color: #000;
+            border: none;
+            padding: 12px 30px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid #333;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-image { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header style="padding: 20px 10%;">
+        <h1>Mafer Atilano Makeup</h1>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>My name is Mafer Atilano</h2>
+            <p>¡Bienvenidos a mi mundo de belleza! Mafer, una apasionada maquilladora lista para ayudarte a lucir y sentirte increíble. Con años de experiencia y un amor profundo por el maquillaje, me especializo en crear looks deslumbrantes que realzan la belleza natural.</p>
+        </div>
+        <div class="hero-image">
+            <img src="assets/134096022_1673857389459907_2043401956863784561_n.jpeg" alt="Mafer Atilano">
+        </div>
+    </section>
+
+    <section class="services">
+        <h1>Our Services</h1>
+        <div class="service-grid">
+            <div class="service-card">
+                <span class="service-number">1</span>
+                <h3>Maquillaje de Novia</h3>
+                <p>Un servicio exclusivo diseñado para que luzcas radiante en tu gran día.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-number">2</span>
+                <h3>Evento Social</h3>
+                <p>Desde un acabado natural hasta algo más sofisticado para tus eventos especiales.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-number">3</span>
+                <h3>Clase de Automaquillaje</h3>
+                <p>Aprende a resaltar tu belleza con una sesión personalizada uno a uno.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact</h2>
+        <form>
+            <div class="form-group">
+                <input type="text" placeholder="First Name">
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Email *">
+            </div>
+            <div class="form-group">
+                <textarea placeholder="Message" rows="4"></textarea>
+            </div>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 by Mafer Atilano Makeup. Boca Del Rio, Veracruz, MX</p>
+    </footer>
+
+</body>
+</html>

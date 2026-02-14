@@ -1,0 +1,113 @@
+:root {
+    --bg-main: #111111;
+    --bg-secondary: #1a1a1a;
+    --accent: #c4a484; /* Elegant Muted Gold */
+    --text-white: #ffffff;
+    --text-gray: #a0a0a0;
+    --spacing: 80px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-white);
+    font-family: 'Raleway', sans-serif;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+/* Typography */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid #333;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+/* Hero Section */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    min-height: 90vh;
+    padding: 0 10%;
+    gap: 60px;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    font-style: italic;
+    margin-bottom: 25px;
+    color: var(--accent);
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: var(--text-gray);
+    max-width: 500px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    filter: grayscale(20%);
+    transition: filter 0.5s ease;
+    border-radius: 2px;
+}
+
+.hero-image img:hover {
+    filter: grayscale(0%);
+}
+
+/* Services Section */
+.services {
+    padding: var(--spacing) 10%;
+    background-color: var(--bg-secondary);
+    text-align: center;
+}
+
+.services h1 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.service-card {
+    padding: 40px;
+    border: 1px solid #333;
+    transition: all 0.4s ease;
+    background: #1e1e1e;
+}
+
+.service-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-10px);
+}
+
+.service-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--accent);
+    opacity: 0.3;
+    display: block;
+}
+
+/* Contact Form */
+.contact {
+    padding
